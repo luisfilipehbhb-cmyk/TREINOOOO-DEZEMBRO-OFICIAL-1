@@ -1,0 +1,11 @@
+{
+  "appId": "com.tatame.treino",
+  "appName": "TATAME",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
